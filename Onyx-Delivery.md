@@ -105,3 +105,11 @@ Merge and full application acceptance remain independently tracked.
 - Reviewed source commit: `1b29d69ee691cf097c4c8fb80d9ca67b5d2d5a25`
 - Linked issues: https://github.com/Swartdraak/Bibliophilarr/issues/383
 - Status: independently reviewed; merge and application acceptance require separate evidence.
+
+<!-- onyx-delivery:da126cf8e0d3355b62be5675ac595f76af0cf3fe -->
+## Reviewed change: PR #411
+
+- Pull request: https://github.com/Swartdraak/Bibliophilarr/pull/411
+- Reviewed source commit: `da126cf8e0d3355b62be5675ac595f76af0cf3fe`
+- Linked issues: https://github.com/Swartdraak/Bibliophilarr/issues/284
+- Status: independently reviewed; merge and application acceptance require separate evidence.
