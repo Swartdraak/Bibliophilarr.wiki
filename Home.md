@@ -1,1 +1,23 @@
-This wiki is being initialized for repository documentation and delivery tracking.
+# Bibliophilarr Wiki
+
+Bibliophilarr tracks authors and books, imports ebooks and audiobooks, and keeps library metadata up to date.
+
+## Install and operate
+
+- [Latest stable release and download checksums](https://github.com/Swartdraak/Bibliophilarr/releases/latest)
+- [Installation and update options](https://github.com/Swartdraak/Bibliophilarr/blob/main/README.md)
+
+## Follow development
+
+- [Issue tracker](https://github.com/Swartdraak/Bibliophilarr/issues)
+- [Pull requests](https://github.com/Swartdraak/Bibliophilarr/pulls)
+- [Upcoming changes](https://github.com/Swartdraak/Bibliophilarr/blob/develop/CHANGELOG.md#unreleased)
+- [Branch and release policy](https://github.com/Swartdraak/Bibliophilarr/blob/develop/BRANCHING.md)
+- [Development setup and tests](https://github.com/Swartdraak/Bibliophilarr/blob/develop/QUICKSTART.md)
+- [Dual-format tracking guide](https://github.com/Swartdraak/Bibliophilarr/blob/develop/wiki/Dual-Format-Tracking.md)
+- [Metadata fallback guide](https://github.com/Swartdraak/Bibliophilarr/blob/develop/wiki/Metadata-Fallback.md)
+- [Local instance configuration and diagnostics](https://github.com/Swartdraak/Bibliophilarr/blob/develop/docs/operations/LOCAL_INSTANCE_OPERATOR_RUNBOOK.md)
+- [Troubleshooting and log collection](https://github.com/Swartdraak/Bibliophilarr/blob/develop/docs/operations/TROUBLESHOOTING_RUNBOOK.md)
+- [Delivery history](Onyx-Delivery)
+
+Use [Discussions](https://github.com/Swartdraak/Bibliophilarr/discussions) for setup questions and the [private reporting process](https://github.com/Swartdraak/Bibliophilarr/security/policy) for security concerns.
