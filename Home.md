@@ -6,6 +6,10 @@ Bibliophilarr tracks authors and books, imports ebooks and audiobooks, and keeps
 
 - [Latest stable release and download checksums](https://github.com/Swartdraak/Bibliophilarr/releases/latest)
 - [Installation and update options](https://github.com/Swartdraak/Bibliophilarr/blob/main/README.md)
+- [Supported integrations](supported)
+- [Settings](settings)
+- [System health and troubleshooting](system)
+- [Frequently asked questions](faq)
 
 ## Follow development
 
