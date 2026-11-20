@@ -53,7 +53,7 @@ Use Test on the relevant Settings → Import Lists or Settings → Connect entry
 
 ## Updates and application data
 
-Use the release channel that matches your installation method. Keep your application data separate from the executable directory and retain a backup before upgrading. [Read the update and branch guide](https://github.com/Swartdraak/Bibliophilarr/blob/main/wiki/Updates-and-Branches.md).
+Use the release channel that matches your installation method. Keep your application data separate from the executable directory and retain a backup before upgrading. [Read the update instructions](https://github.com/Swartdraak/Bibliophilarr/blob/main/README.md#updates) for your installation.
 
 <a name="invalid-api-key"></a>
 <a name="metadata-provider-api-keys"></a>

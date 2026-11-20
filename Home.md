@@ -15,6 +15,7 @@ Bibliophilarr tracks authors and books, imports ebooks and audiobooks, and keeps
 
 - [Issue tracker](https://github.com/Swartdraak/Bibliophilarr/issues)
 - [Pull requests](https://github.com/Swartdraak/Bibliophilarr/pulls)
+- [Current project status](https://github.com/Swartdraak/Bibliophilarr/blob/develop/PROJECT_STATUS.md)
 - [Upcoming changes](https://github.com/Swartdraak/Bibliophilarr/blob/develop/CHANGELOG.md#unreleased)
 - [Branch and release policy](https://github.com/Swartdraak/Bibliophilarr/blob/develop/BRANCHING.md)
 - [Development setup and tests](https://github.com/Swartdraak/Bibliophilarr/blob/develop/QUICKSTART.md)
