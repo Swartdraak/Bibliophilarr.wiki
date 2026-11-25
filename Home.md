@@ -13,6 +13,8 @@ Bibliophilarr tracks authors and books, imports ebooks and audiobooks, and keeps
 
 ## Follow development
 
+Stable installation instructions apply to the published release. The catalogue and metadata work is still undergoing full-library acceptance. Follow [the catalogue acceptance issue](https://github.com/Swartdraak/Bibliophilarr/issues/484) for the current candidate and release status.
+
 - [Issue tracker](https://github.com/Swartdraak/Bibliophilarr/issues)
 - [Pull requests](https://github.com/Swartdraak/Bibliophilarr/pulls)
 - [Current project status](https://github.com/Swartdraak/Bibliophilarr/blob/develop/PROJECT_STATUS.md)
