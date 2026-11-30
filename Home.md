@@ -5,6 +5,7 @@ Bibliophilarr tracks authors and books, imports ebooks and audiobooks, and keeps
 ## Install and operate
 
 - [Latest stable release and download checksums](https://github.com/Swartdraak/Bibliophilarr/releases/latest)
+- [Upgrade from v1.1.0 and restore from backup](https://github.com/Swartdraak/Bibliophilarr/blob/main/README.md#upgrade-an-existing-installation)
 - [Installation and update options](https://github.com/Swartdraak/Bibliophilarr/blob/main/README.md)
 - [Supported integrations](supported)
 - [Settings](settings)
@@ -13,7 +14,7 @@ Bibliophilarr tracks authors and books, imports ebooks and audiobooks, and keeps
 
 ## Follow development
 
-Stable installation instructions apply to the published release. The catalogue and metadata work is still undergoing full-library acceptance. Follow [the catalogue acceptance issue](https://github.com/Swartdraak/Bibliophilarr/issues/484) for the current candidate and release status.
+The stable release notes document supported upgrades, backup-based rollback, and known limits. Catalogue matching, unmatched files, bibliographies, and artwork remain active work. Follow the [catalogue acceptance issue](https://github.com/Swartdraak/Bibliophilarr/issues/484) for validation details.
 
 - [Issue tracker](https://github.com/Swartdraak/Bibliophilarr/issues)
 - [Pull requests](https://github.com/Swartdraak/Bibliophilarr/pulls)
